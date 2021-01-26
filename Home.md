@@ -14,6 +14,8 @@ $ npm run dev:tsoa
 - [x] express.js
 - [x] mongodb
 - [x] tsoa-community
+- [x] reactjs
+
 
 ### Application will run by default on port:`8000`
 
