@@ -15,7 +15,7 @@ $ npm run dev:tsoa
 - [x] mongodb
 - [x] tsoa-community
 
-### Application will run by default on port:`8080`
+### Application will run by default on port:`8000`
 
 <br>
 <h3 align=""> API </h3> <br>
