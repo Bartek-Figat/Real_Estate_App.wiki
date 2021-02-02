@@ -12,7 +12,7 @@ $ npm run dev:tsoa
 
 - [x] node.js
 - [x] express.js
-- [x] mongodb
+- [x] mongodb node.js driver
 - [x] tsoa-community
 - [x] reactjs
 
